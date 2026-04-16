@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lab07</string>
+    <string name="Shared_Prefs">Shared Preferences</string>
+    <string name="Storage">Storage</string>
+    <string name="Room_Database">Room Database</string>
+    <string name="Sensors">Sensors</string>
+    <string name="Media_Player">Media Player</string>
+    <string name="Light_Theme">Light Theme</string>
+    <string name="Dark_Theme">Dark Theme</string>
+    <string name="Enter_text">Enter text</string>
+    <string name="Save_Internal">Save Internal</string>
+    <string name="Read_Internal">Read Internal</string>
+    <string name="Output_here">Output here</string>
+    <string name="Enter_student_name">Enter student name</string>
+    <string name="Add_student">Add student</string>
+    <string name="Student_list">Student list</string>
+    <string name="Sensor_data">Sensor data</string>
+    <string name="X">X: 0</string>
+    <string name="Y">Y: 0</string>
+    <string name="Z">Z: 0</string>
+    <string name="Play">Play / Pause</string>
+
+
+</resources>
